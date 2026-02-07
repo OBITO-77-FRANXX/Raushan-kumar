@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raushan Kumar - Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <nav>
+        <button class="active" onclick="go(0,this)"><i class="fa-solid fa-house"></i></button>
+        <button onclick="go(1,this)"><i class="fa-solid fa-user"></i></button>
+        <button onclick="go(2,this)"><i class="fa-solid fa-code"></i></button>
+        <button onclick="go(3,this)"><i class="fa-solid fa-screwdriver-wrench"></i></button>
+        <button onclick="go(4,this)"><i class="fa-solid fa-address-book"></i></button>
+    </nav>
+
+    <div class="slider" id="slider">
+
+        <!-- HOME -->
+        <div class="section active white">
+            <div class="home_box">
+                <!-- small size image -->
+                <img src="Image.jpeg" class="photo" onclick="openImage()">
+
+                <!-- Overlay for full size image -->
+                <div class="overlay" id="overlay" onclick="closeImage()"></div>
+
+                <!-- full size image -->
+                <img src="Image.jpeg" class="full-img" id="fullImage" onclick="closeImage()">
+                <h1>Raushan Kumar</h1>
+                <p class="skill_title">I am a <span id="element"></span></p>
+            </div>
+        </div>
+
+        <!-- ABOUT -->
+        <div class="section black">
+            <div class="box">
+                <div class="box-title">ABOUT</div>
+                <p>
+
+                    My name is <b>Raushan Kumar</b>. I am a <b>BCA student</b> (2025 – 2028) with a good understanding
+                    of
+                    <b>C
+                        Programming Language</b>. I am passionate about coding and problem-solving.
+
+                    I am highly motivated, eager to learn, and dedicated to my work. I face challenges with a positive
+                    mindset and never give up easily. My goal is to continuously improve my technical skills and grow as
+                    a successful IT professional.
+
+                </p>
+            </div>
+        </div>
+
+        <!-- SKILLS -->
+        <div class="section white">
+            <div class="boxx">
+                <div class="box-title">SKILLS</div>
+                <i class="devicon-html5-plain colored"></i>
+                <i class="devicon-css3-plain colored"></i>
+                <i class="devicon-javascript-plain colored"></i>
+                <i class="devicon-c-plain colored"></i>
+            </div>
+        </div>
+
+        <!-- ABOUT -->
+        <div class="section black">
+            <div class="box">
+                <div class="box-title">PROJECTS</div>
+                <section class="project-slider">
+
+                    <button class="arrow left" onclick="prevProject()">&#10094;</button>
+
+                    <a id="projectLink" href="#" target="_blank" class="project-card">
+                        <img id="projectImage" src="Pro-1.png" alt="Project">
+                        <div class="overlay">
+                            <h3 id="projectTitle">Portfolio Website</h3>
+                            <p>Click to view project</p>
+                        </div>
+                    </a>
+
+                    <button class="arrow right" onclick="nextProject()">&#10095;</button>
+
+                </section>
+            </div>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="section white">
+            <div class="box">
+                <div class="box-title">CONTACT</div>
+
+                <div class="contact">
+                    <div class="contact-row">
+                        <a href="tel:+918298688061"><i class="fa-solid fa-phone"></i></a>
+                        <a href="https://wa.me/918298688061" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+
+                    <div class="contact-row"> <a
+                            href="https://www.instagram.com/raushan_kumar_7pr?igsh=MWtlejhwYmNnMHdvdA=="
+                            target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/raushan.kumar.878740" target="_blank"><i
+                                class="fa-brands fa-facebook"></i></a>
+                        <a href="mailto:raushan776699@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+
+                    <div class="address">📍📍 Bihar, India 📍📍</div>
+
+                </div>
+            </div>
+
+
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
